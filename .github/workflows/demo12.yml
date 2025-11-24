@@ -1,0 +1,11 @@
+name: Hello World Workflow
+
+on: [push] # This workflow runs on every push to any branch
+
+jobs:
+  build:
+    runs-on: ubuntu-latest # Specifies the operating system for the job
+
+    steps:
+      - name: Print Hello World # A step to execute a shell command
+        run: echo "Hello, World!"
